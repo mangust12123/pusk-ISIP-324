@@ -141,7 +141,7 @@ namespace ExpenseTracker
                 {
                     Console.Write("\nЧто ищем? ");
                     string search = Console.ReadLine();
-                    bool found = false; // Флаг, нашли ли мы что-то
+                    bool found = false;
 
                     for (int i = 0; i < n; i++)
                     {
